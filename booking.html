@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #0a0f1a;
+            color: white;
+        }
+        header{
+            background-color: #0a0f1a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+        }
+        .logo{
+            color: white;
+            font-size: 60px;
+        }
+        nav a{
+            text-decoration: none;
+            color: white;
+            font-size: 40px;
+            margin-right: 30px;
+        }
+        .formaya{
+            background-color: #0f1625;
+            width: 50%;
+            display:flex;
+            justify-content: space-around;
+}
+
+     .parent {
+       
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        background-color: #0f1625;
+        justify-content: space-between;
+        width : 90%;
+        padding: 50px;
+        gap: 200px;
+        margin-left:20px;
+        
+    }
+    .parent-option{
+        background-color: #0f1625;
+        width : 90%;
+        margin-left:20px;
+        padding: 50px;
+        gap: 200px;
+    }
+   
+    input{ 
+        width: 200px;
+        
+    }
+    select{
+        width: 400px;
+        background-color: #0a0f1a;
+        color: aliceblue;
+    }
+     button 
+     
+     
+     {
+        background-color: rgb(44, 44, 255);
+        color: aliceblue;
+        border-radius: 3px;
+        border: none;
+        width: 100px;
+        
+    }
+    fieldset{
+        width: 70%;
+    }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">We School</div>
+        <nav>
+            <a href="Home.html">Home</a>
+            <a href="blog.html">Blog</a>
+        </nav>
+    </header>
+     <h1>Booking Form</h1>
+    <div class="parent">
+       
+        
+        <div class="formya">
+            <label for="full name">Full Name</label>
+            <input type="text" name="full name" id="full name" placeholder="Enter Your Name" required>
+            <br>
+            <br>
+            <label for="phone">Phone</label>
+            <input type="text" name="phone" id="phone" placeholder="Enter Your Phone" required>
+            <br>
+            <br>
+                        <label for="preferred date">Preferred Date</label>
+            <input type="date" name="preferred date" id="preferred date" placeholder="Enter Your preferred date" required>
+            <br>
+            <br>
+        </div>
+        <div class="formaye">
+             <label for="Email">Email</label>
+            <input type="email" name="Email" id="Email" placeholder="Enter Your Email" required>
+            <br>
+            <br>
+            <label for="number of attendees">number of attendees</label>
+            <input type="number" name="number of attendees" id="number of attendees" required value="0">
+            <br>
+            <br>
+            <label for="courses">courses</label>
+            
+            <br>
+            <select name="courses" id="courses">
+                <option value="Html">Html&css</option>
+                <option value="Css">Java Script</option>
+                <option value="Java Script">Python</option>
+            </select>
+        </div>
+        
+        
+    </div>
+    <div class="parent-option">
+    <div class="option">
+       
+        <fieldset>
+ <legend>options</legend>
+
+ <label ><input type="checkbox" >corsses materials</label>
+  <label ><input type="checkbox" >certificate</label>
+   
+        </fieldset>
+<br>
+<br>
+                <fieldset>
+ <legend>Gender</legend>
+
+ <label ><input type="radio" name="gender">Male</label>
+ <label ><input type="radio" name="gender">Female</label>
+   
+        </fieldset>
+    </div>
+    <br>
+    <br>
+   
+    Attachment  <input type="file"> 
+    <br>
+    <br>
+  <label><textarea  placeholder="any additional info....."></textarea>Notes 
+     </label>
+     <br>
+     <br>    
+       <button type="submit">submt Booking</button>
+       
+
+       <button type="reset">cancel</button>
+     </div>
+</body>
+</html>

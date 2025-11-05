@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WE School Layout with Sections</title>
+    
+    <style>
+
+        body {
+            background-color: #0d1117;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        
+        main {
+            padding: 40px ;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px;
+            background-color: #161b22;
+        }
+        .header, .logo{
+          font-size: 25px;
+          color: white;
+        }
+        .header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 25px;
+        }
+        header a:hover{
+          color: #58a6ff;
+          transition: 2s;
+        }
+        .login-button {
+            border: 1px solid #58a6ff;
+            padding: 5px 15px;
+            border-radius: 6px;
+        }
+        .about {
+            background:url('laptop.jpeg') no-repeat center/cover; 
+            height: 300px;
+            display: flex;
+            align-items: center;
+            padding-left: 50px;
+        }
+        .about h1 { font-size: 40px; margin-bottom: 5px; }
+        .about p { font-size: 18px; margin-bottom: 25px; color: rgb(153, 141, 141); }
+        .about button {
+            padding: 10px 20px;
+            margin-right: 10px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+        }
+        .get-started { background-color: #58a6ff; color: white; }
+
+        .main-heading {
+            color: #58a6ff;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        #our-programs .content-heading {
+            display: grid;
+            grid-template-columns: auto auto 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        .card {
+            background-color: #161b22;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+        }
+        .card:hover{
+            transform: translatey(-20px);
+            transition: 1s;
+        }
+                .card_sa:hover{
+            transform: translatey(-20px);
+            transition: 1s ease;
+        }
+        .card h3 {
+            font-size: 16px;
+        }
+
+        #projects {
+            margin-top: 40px;
+        }
+        #projects .content-inf {
+            display: flex;
+            gap: 20px;
+        }
+        .project-cards {
+            background-color: #161b22;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+        }
+                .project-carda {
+            background-color: #161b22;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+        }
+                .project-carde {
+            background-color: #161b22;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+        }
+
+        .project-card-content {
+            padding: 15px;
+        }
+
+        .card_sa{
+           background-color: #161b22;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+            grid-row: span 2;
+            width: 400px;
+        }
+        .project-card-content img{
+          border-radius: 10px;
+        }
+        .only a:hover{
+            background-color: #58a6ff;
+            transition: 2s;
+        }
+        h1{
+            color: white;
+        }
+        p{
+            color: white;
+        }
+        h3{
+            color: white;
+        }
+        ul{
+            color: white;
+        }
+        .learn_more a:hover{
+            background-color: #58a6ff;
+            transition: 2s;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">WE School</div>
+        <nav>
+            <a href="Home.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">about</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">contact</a>
+            <a href="#" class="login-button">Login</a>
+        </nav>
+    </header>
+
+    <section class="about">
+        <div class="about-inf">
+            <h1>Welcome to WE School</h1>
+            <p>Learn web development - responsive layouts with Flexbox & CSS Grid</p>
+            <div class="buttons">
+                <button class="get-started">Get Started</button>
+                <button class="read-our-blog" style="border: 1px solid #58a6ff; background-color: transparent; color: white;">Read Our Blog</button>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="our-programs">
+            <h2 class="main-heading">Our Programs</h2>
+            <div class="content-heading">
+                <div class="card" style="transform: 0.4;">
+                    <h3>HTML & CSS Basics</h3>
+                    <p>Understand structure, styling, and developer tools.</p>
+                </div>
+                <div class="card">
+                    <h3>Responsive Design</h3>
+                    <p>Media queries, mobile-first, and cross-device layouts.</p>
+                </div>
+                
+
+                 <div class="card_sa">
+                    <h3 style="color: #58a6ff; font-size: 20px;">Auto-Content Texts (TPK)</h3>
+                    <p> Huge question bank and automation project ideas.</p>
+                    <ul>
+                      <li>Question Bank Per Topic</li>
+                      <li>Compose Tests By Galedory</li>
+                      <li>Auto Correct & Feedback (Project Extension)</li>
+                    </ul>
+                    <br>
+                    <div class="learn_more"><a href="#" style="color:#58a6ff; text-decoration: none; border: #58a6ff solid 1px ; padding: 15px; border-radius: 10px; color: white; ">Learn More</a></div>
+                </div>
+
+                <div class="card">
+                    <h3>Project : Blog</h3>
+                    <p>build a styled blog and multi-page site</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Flexbox & Grid</h3>
+                    <p>Create modern layouts using Flexbox and CSS Grid.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr style="border-color: #30363d; margin: 40px 0; border: solid 0.1px;">
+
+        <section id="projects">
+            <h2 class="main-heading">Student Projects</h2>
+            <div class="content-inf">
+                <div class="project-cards">
+                    <div class="project-card-content">
+                      <img src="we school blog.jpeg" alt="img" width="300px" height="150px">
+                        <h3>WE School Blog</h3>
+                        <p>Simple blog using CSS Grid - responsive.</p>
+                    </div>
+                </div>
+                <div class="project-carda">
+                    <div class="project-card-content">
+                      <img src="auto app.jpeg" alt="img" width="300px" height="150px">
+                        <h3>Auto-Texts App</h3>
+                        <p>Text composer project idea using Flexbox.</p>
+                    </div>
+                </div>
+                <div class="project-carde">
+                    <div class="project-card-content">
+                      <img src="caffff.jpeg" alt="img" width="320px" height="150px">
+                        <h3>Booking Form</h3>
+                        <p>Booking form using Grid & Flexbox for inputs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
